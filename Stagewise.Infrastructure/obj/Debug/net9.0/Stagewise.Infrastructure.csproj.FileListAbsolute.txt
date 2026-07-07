@@ -1,0 +1,17 @@
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.AssemblyInfo.cs
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\bin\Debug\net9.0\Stagewise.Infrastructure.deps.json
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\bin\Debug\net9.0\Stagewise.Infrastructure.runtimeconfig.json
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\bin\Debug\net9.0\Stagewise.Infrastructure.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\bin\Debug\net9.0\Stagewise.Infrastructure.pdb
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\bin\Debug\net9.0\Stagewise.Domain.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\bin\Debug\net9.0\Stagewise.Domain.pdb
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewis.8C413E44.Up2Date
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\refint\Stagewise.Infrastructure.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.pdb
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\Stagewise.Infrastructure.genruntimeconfig.cache
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Infrastructure\obj\Debug\net9.0\ref\Stagewise.Infrastructure.dll

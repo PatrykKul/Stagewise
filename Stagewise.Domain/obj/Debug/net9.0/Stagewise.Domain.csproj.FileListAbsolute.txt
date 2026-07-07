@@ -1,0 +1,11 @@
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\bin\Debug\net9.0\Stagewise.Domain.deps.json
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\bin\Debug\net9.0\Stagewise.Domain.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\bin\Debug\net9.0\Stagewise.Domain.pdb
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\Stagewise.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\Stagewise.Domain.AssemblyInfoInputs.cache
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\Stagewise.Domain.AssemblyInfo.cs
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\Stagewise.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\Stagewise.Domain.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\refint\Stagewise.Domain.dll
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\Stagewise.Domain.pdb
+C:\Users\Patryk\Desktop\Projekty\Portfolio\Stagewise\Stagewise.Domain\obj\Debug\net9.0\ref\Stagewise.Domain.dll
